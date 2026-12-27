@@ -6,7 +6,7 @@ IT 용어사전을 내장한 Windows용 회의록 앱입니다. 녹음이나 음
 
 ## 설치
 
-1. [Releases](../../releases/latest)에서 `GureumBrief.exe`를 받습니다.
+1. [Releases](../../releases)에서 `GureumBrief.exe`를 받습니다.
 2. 실행하면 검은 창이 열리고, 처음 한 번 음성 인식 모델과 변환기를 약 1.2GB 내려받습니다.
 3. 끝나면 브라우저에 앱이 열립니다. 검은 창을 닫으면 앱이 꺼집니다.
 
