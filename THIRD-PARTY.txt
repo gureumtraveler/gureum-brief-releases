@@ -4,7 +4,7 @@
 
 | 구성요소 | 라이선스 | 지킬 점 |
 |---|---|---|
-| ffmpeg-static, ffmpeg 실행 파일 | GPL-3.0-or-later | 별도 프로세스로 실행합니다. 설치 파일에 함께 넣어 배포하면 GPL 고지와 소스 제공 의무가 생깁니다. |
+| ffmpeg 9.1 실행 파일(gyan.dev 빌드, Windows), ffmpeg-static(개발용) | GPL-3.0-or-later | 별도 프로세스로 실행합니다. 설치 파일에 함께 넣어 배포하면 GPL 고지와 소스 제공 의무가 생깁니다. |
 | SenseVoice Small (빠름) | FunASR Model License 1.1 | 출처와 저작자(Alibaba Group, FunASR), 모델 이름을 표시해야 합니다. |
 | Qwen3-ASR 0.6B (정밀) | Apache-2.0 | 라이선스와 고지를 유지합니다. |
 | pyannote segmentation 3.0 | MIT, Copyright (c) 2022 CNRS | 저작권 표시를 유지합니다. |
